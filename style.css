@@ -1,0 +1,71 @@
+.shad{
+    box-shadow: 1px 1px 1px rgba(224, 224, 224,0.8) !important;
+    margin-bottom: 2px;
+}
+.items{
+    font-size: 14px;
+}
+.home{
+    font-size: 14px;
+}
+.items:hover{
+    color: orange !important;
+}
+.flu{
+    display: flex;
+    justify-content: space-around;
+}
+.banner{
+    background-image: url(images/home-banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:fixed;
+    height: 700px;
+}
+.discover{
+    color: orange;
+    background-color: rgb(40, 40, 40);
+    border-radius: 5px;
+    width:170px;
+    height: 55px;
+    border: none;
+}
+.discover:hover{
+    transition: 0.4s all ease;
+    color: black;
+    background-color: orange;
+}
+.service{
+    letter-spacing: -2px;
+    color: black;
+}
+.tex{
+    font-size: 15px;
+    line-height: 25px;
+    color: gray;
+}
+.second:hover{
+    transition: 0.4s all ease;
+    transform: scale(1.01);
+    box-shadow: 1px 1px 10px rgb(206, 206, 206);
+}
+.grid:hover{
+    color: rgba(255, 165, 0, 0.7);
+}
+/* .grid1{
+    background-image: url(https://preview.colorlib.com/theme/builder/img/builder/builder-1.jpg);
+}
+.grid2{
+    background-image: url(https://preview.colorlib.com/theme/builder/img/builder/builder-2.jpg);
+}
+.grid3{
+    background-image: url(https://preview.colorlib.com/theme/builder/img/builder/builder-3.jpg);
+} */
+ .second:hover{
+    .third{color: orange;}
+ }
+ .last{
+    background-color: rgb(36, 36, 36);
+    margin: 0;
+    padding: 30px;
+ }

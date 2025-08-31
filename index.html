@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+
+  <div class="main">
+
+    <nav class=" w-100 navbar navbar-expand-lg navbar-light bg-light shad" style="position: fixed;z-index:1;">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"><i
+                  style="color: rgb(178, 178, 178); font-size: 10px;" class="fa-brands fa-facebook-f ms-5"></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><i style="color: rgb(178, 178, 178); font-size: 10px;"
+                  class="fa-brands fa-twitter"></i></a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#"><i style="color: rgb(178, 178, 178); font-size: 10px;"
+                  class="fa-solid fa-basketball"></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="#" aria-disabled="true"><i style="color: rgb(178, 178, 178); font-size: 10px;"
+                  class="fa-regular fa-bell"></i></a>
+            </li>
+          </ul>
+          <form class="d-flex">
+            <select class="border me-2 text-secondary " name="language">
+              <option class="lang bg-light" selected>English</option>
+              <option class="lang bg-light">Bangla</option>
+              <option class="lang bg-light">Indian</option>
+              <option class="lang bg-light">Aus</option>
+            </select>
+            <button class="btn btn-outline-warning me-5" type="submit">Free Quote!</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light p-3  d-flex w-100 " style="position: fixed; top: 57px;z-index: 1;">
+      <div class="container-fluid d-flex justify-content-center">
+          <a class="navbar-brand" href="#"><img class="ms-5"
+              src="https://preview.colorlib.com/theme/builder/img/logo.png" alt=""></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        
+        <div class="collapse navbar-collapse d-flex justify-content-end" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item ">
+              <a class="nav-link active text-warning home" aria-current="page" href="#">HOME</a>
+            </li>&ensp;&ensp;
+            <li class="nav-item">
+              <a class="nav-link active items" aria-current="page" href="#">ABOUT</a>
+            </li>&ensp;&ensp;
+            <li class="nav-item">
+              <a class="nav-link active items" aria-current="page" href="#">SERVICES</a>
+            </li>&ensp;&ensp;
+            <li class="nav-item">
+              <a class="nav-link active items" aria-current="page" href="#">PAGES</a>
+            </li>&ensp;&ensp;
+            <li class="nav-item">
+              <a class="nav-link active items" aria-current="page" href="#">BLOG</a>
+            </li>&ensp;&ensp;
+            <li class="nav-item">
+              <a class="nav-link active items" aria-current="page" href="#">CONTACT</a>
+            </li>&ensp;&ensp;
+            <li class="nav-item">
+              <a class="nav-link active " aria-current="page" href="#"><i
+                  class="fa-solid fa-magnifying-glass me-5"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- section 1 start -->
+
+    <div class="banner d-flex align-items-center justify-content-center flex-column mb-5">
+      <h1 class="text-white ">Build Your <span class="text-dark bg-warning rounded">Dream</span> </h1> <br>
+      <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus eveniet consequatur eos <br> expedita ut nesciunt doloribus dignissimos adipisci perspiciatis voluptatum!</p> <br>
+      <button class="discover">Discover Now</button>
+    </div>
+
+    <!-- section 1 end -->
+
+     <!-- section 2 start -->
+
+        <div style="margin-top: 120px; margin-bottom: 80px;" >
+
+
+        <div style="margin-bottom: 80px;" class="text-center ">
+          <h1 class="fw-bold service">Our Offered Services</h1>
+          <p class="text-secondary">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-center align-items-center gap-4 ">
+          
+          <div class="card ps-5 pe-5 p-3 second " style="width: 360px; border: none;">
+            <div class="card-body text-center">
+              <img src="images/service-icon-1.png" class="card-img-top w-25" alt="..."> <br><br>
+              <h5 class="card-title fw-bold">Building Drawings</h5>
+              <p class="card-text tex">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis doloribus voluptate eaque modi.</p>
+            </div>
+          </div>
+
+          <div class="card ps-5 pe-5 p-3 second " style="width: 360px; border: none;">
+            <div class="card-body text-center">
+              <img src="images/service-icon-2.png" class="card-img-top w-25" alt="..."> <br><br>
+              <h5 class="card-title fw-bold">Painting Constructions</h5>
+              <p class="card-text tex">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis doloribus voluptate eaque modi.</p>
+            </div>
+          </div>
+
+          <div class="card ps-5 pe-5 p-3 second " style="width: 360px; border: none;">
+            <div class="card-body text-center">
+              <img src="images/service-icon-3.png" class="card-img-top w-25" alt="..."> <br><br>
+              <h5 class="card-title fw-bold">Repairing Constructions</h5>
+              <p class="card-text tex">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis doloribus voluptate eaque modi.</p>
+            </div>
+          </div>
+
+        </div>
+
+        </div>
+
+     <!-- section 2 end -->
+
+
+     <!-- section 3 start -->
+
+    <div style="margin-top: 120px; margin-bottom: 80px;">
+
+      <div style="margin-bottom: 80px;" class="text-center ">
+        <h1 class="fw-bold service">Our Latest Projects</h1>
+        <p class="text-secondary">Who are in extremely love with eco friendly system.</p>
+      </div>
+
+      <div>
+      
+        <div class="row w-100">
+          <!-- <div class="col-4 p-0 grid1"></div>
+          <div class="col-4 p-0 grid2"></div>
+          <div class="col-4 p-0 grid3"></div> -->
+          <img class="col-4 p-0 grid " src="https://preview.colorlib.com/theme/builder/img/builder/builder-1.jpg" alt="">
+          <img class="col-4 p-0 grid " src="https://preview.colorlib.com/theme/builder/img/builder/builder-2.jpg" alt="">
+          <img class="col-4 p-0 grid " src="https://preview.colorlib.com/theme/builder/img/builder/builder-3.jpg" alt="">
+        </div>
+        <div class="row w-100">
+          <img class="col-4 p-0 grid "  src="https://preview.colorlib.com/theme/builder/img/builder/builder-4.jpg" alt="">
+          <img class="col-4 p-0 grid "  src="https://preview.colorlib.com/theme/builder/img/builder/builder-5.jpg" alt="">
+          <img class="col-4 p-0 grid "  src="https://preview.colorlib.com/theme/builder/img/builder/builder-6.jpg" alt="">
+        </div>
+        
+      </div>
+
+
+    </div>
+
+     <!-- section 3 end -->
+
+
+     <!-- section 4 start -->
+
+     <div style="margin-top: 120px; margin-bottom: 80px;">
+
+      <div style="margin-bottom: 80px;" class="text-center ">
+        <h1 class="fw-bold service">Meet Our Expert Members</h1>
+        <p class="text-secondary">Who are in extremely love with eco friendly system.</p>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-evenly">
+
+        <div class="card gap-5" style="width: 18rem;">
+          <img src="https://preview.colorlib.com/theme/builder/img/team/team-1.jpg" class="card-img-top" alt="...">
+          <div class="card-body text-center d-flex align-content-between flex-column ">
+            <h5 class="card-title">Ethel Davis</h5>
+            <p class="card-text">Managing Director (Sales)</p>
+          </div>
+        </div>
+
+        <div class="card gap-5" style="width: 18rem;">
+          <img src="https://preview.colorlib.com/theme/builder/img/team/team-2.jpg" class="card-img-top" alt="...">
+          <div class="card-body text-center d-flex align-content-between flex-column ">
+            <h5 class="card-title">Ethel Davis</h5>
+            <p class="card-text">Managing Director (Sales)</p>
+          </div>
+        </div>
+
+        <div class="card gap-5" style="width: 18rem;">
+          <img src="https://preview.colorlib.com/theme/builder/img/team/team-3.jpg" class="card-img-top" alt="...">
+          <div class="card-body text-center d-flex align-content-between flex-column ">
+            <h5 class="card-title">Ethel Davis</h5>
+            <p class="card-text">Managing Director (Sales)</p>
+          </div>
+        </div>
+
+        <div class="card gap-5" style="width: 18rem;">
+          <img src="https://preview.colorlib.com/theme/builder/img/team/team-4.jpg" class="card-img-top" alt="...">
+          <div class="card-body text-center d-flex align-content-between flex-column ">
+            <h5 class="card-title">Ethel Davis</h5>
+            <p class="card-text">Managing Director (Sales)</p>
+          </div>
+        </div>
+
+      </div>
+
+
+
+     </div>
+
+     <!-- section 4 end -->
+
+      <!-- section 5 start -->
+
+     <div style="margin-top: 120px; margin-bottom: 80px;">
+
+
+      <div style="margin-bottom: 80px;" class="text-center ">
+        <h1 class="fw-bold service">Some Features that Made us Unique</h1>
+        <p class="text-secondary">Who are in extremely love with eco friendly system.</p>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-around">
+
+        <div class="card p-4 gap-3 m-3 second" style="width: 22rem;">
+          <div class="card-body third">
+            <h5 class="card-title"> <i class="fa-regular fa-user"></i> Expert Technicians</h5>
+          </div>
+            <p class="card-text">Usage of the Internet is becoming more  common due to rapid advancement of  technology and power.</p>
+        </div>
+  
+        <div class="card p-4 gap-3 m-3 second" style="width: 22rem;">
+          <div class="card-body third">
+            <h5 class="card-title"> <i class="fa-solid fa-file-invoice"></i> Professional Service</h5>
+          </div>
+            <p class="card-text">Usage of the Internet is becoming more  common due to rapid advancement of  technology and power.</p>
+        </div>
+  
+        <div class="card p-4 gap-3 m-3 second" style="width: 22rem;">
+          <div class="card-body third">
+            <h5 class="card-title"> <i class="fa-solid fa-tty"></i> Great Support</h5>
+          </div>
+            <p class="card-text">Usage of the Internet is becoming more  common due to rapid advancement of  technology and power.</p>
+        </div>
+  
+        <div class="card p-4 gap-3 m-3 second" style="width: 22rem;">
+          <div class="card-body third">
+            <h5 class="card-title"> <i class="fa-solid fa-rocket"></i> Technical Skills</h5>
+          </div>
+            <p class="card-text">Usage of the Internet is becoming more  common due to rapid advancement of  technology and power.</p>
+        </div>
+  
+        <div class="card p-4 gap-3 m-3 second" style="width: 22rem;">
+          <div class="card-body third">
+            <h5 class="card-title"> <i class="fa-regular fa-gem"></i> Highly Recomended</h5>
+          </div>
+            <p class="card-text">Usage of the Internet is becoming more  common due to rapid advancement of  technology and power.</p>
+        </div>
+  
+        <div class="card p-4 gap-3 m-3 second" style="width: 22rem;">
+          <div class="card-body third">
+            <h5 class="card-title"> <i class="fa-solid fa-comment"></i> Positive Reviews</h5>
+          </div>
+            <p class="card-text">Usage of the Internet is becoming more  common due to rapid advancement of  technology and power.</p>
+        </div>
+
+      </div>
+
+
+
+     </div>
+
+      <!-- section 5 end -->
+
+
+      <!-- section 6 start -->
+
+   <div class="d-flex flex-wrap  justify-content-around " style="margin-top: 120px; margin-bottom: 80px;">
+    <div class="card mb-3 second" style="max-width: 540px;">
+      <div class="row g-0">
+        <div class="col-md-4 d-flex align-items-center justify-content-center">
+          <img src="https://preview.colorlib.com/theme/builder/img/testimonials/testi-1.png" class="img-fluid rounded-start" alt="...">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+            <h5 class="card-title">Mark Alviro Weins </h5>
+            <p class="card-text fw-bold"><small class="text-muted">CEO at Google</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-3 second" style="max-width: 540px;">
+      <div class="row g-0">
+        <div class="col-md-4 d-flex align-items-center justify-content-center">
+          <img src="https://preview.colorlib.com/theme/builder/img/testimonials/testi-2.png" class="img-fluid rounded-center" alt="...">
+        </div>
+        <div class="col-md-8">
+          <div class="card-body">
+            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+            <h5 class="card-title">Mark Alviro Weins</h5>
+            <p class="card-text fw-bold"><small class="text-muted">CEO at Google</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+   </div>
+
+      <!-- section 6 end -->
+
+
+      <!-- section 7 start -->
+
+      <div class="d-flex flex-wrap justify-content-around" style="margin-top: 120px; margin-bottom: 80px;">
+        
+      <img src="https://preview.colorlib.com/theme/builder/img/clients-logo/c-logo-1.png" alt="">
+      <img src="https://preview.colorlib.com/theme/builder/img/clients-logo/c-logo-2.png" alt="">
+      <img src="https://preview.colorlib.com/theme/builder/img/clients-logo/c-logo-3.png" alt="">
+      <img src="https://preview.colorlib.com/theme/builder/img/clients-logo/c-logo-4.png" alt="">
+      <img src="https://preview.colorlib.com/theme/builder/img/clients-logo/c-logo-5.png" alt="">
+
+      </div>
+
+      <!-- section 7 end -->
+
+
+      <!-- section 8 start -->
+
+      <div class="last" style="margin-top: 120px;">
+
+        <div class="d-flex flex-wrap justify-content-around">
+          <div>
+            <h1 class="text-white">About Us</h1> <br>
+            <p class="text-secondary">Lorem ipsum dolor sit amet, <br>  consectetur adipisicing elit, sed do <br> eiusmod tempor incididunt ut labore <br> dolore magna aliqua.</p>
+          </div>
+  
+          <div>
+            <h1 class="text-white">Contact Us</h1> <br>
+            <p class="text-secondary">56/8, Santa Monica bullevard, Los angeles, <br> california, United states of america</p>
+            <p class="h2 text-warning">012-6532-568-9746</p>
+            <p class="h2 text-warning">012-6532-568-9746</p>
+          </div>
+  
+  
+          <div>
+            <h1 class="text-white">News Letter</h1> <br>
+            <p class="text-secondary">You can trust us. we only send promo offers, not a single spam.</p>
+            <input class="rounded border-none" size="60px" placeholder="Your email address" type="email">
+          </div>
+        </div>
+
+        <br><br>
+        <div class="d-flex flex-wrap justify-content-around ">
+          <p class="text-white">Copyright ©2025 All rights reserved | This template is made with  by <span class="text-warning">Colorlib</span></p>
+
+         <div>
+          <i
+          style="color: rgb(178, 178, 178); font-size: 10px;" class="fa-brands fa-facebook-f ms-5"></i>
+          <i style="color: rgb(178, 178, 178); font-size: 10px;"
+          class="fa-brands fa-twitter"></i>
+          <i style="color: rgb(178, 178, 178); font-size: 10px;"
+          class="fa-solid fa-basketball"></i>
+          <i style="color: rgb(178, 178, 178); font-size: 10px;"
+          class="fa-regular fa-bell"></i>
+         </div>
+
+        </div>
+
+      </div>
+
+      <!-- section 8 end -->
+
+
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
